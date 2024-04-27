@@ -1,1 +1,1 @@
-a![](https://github.com/AnaAlcazar/Shared-Projects/blob/main/Pacman/Wiki/Test.png)
+![](https://github.com/AnaAlcazar/Shared-Projects/blob/Pacman/Pacman/Wiki/Test.png)
